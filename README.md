@@ -14,6 +14,7 @@ Mỗi nguồn có cấu trúc dữ liệu riêng, được chuẩn hóa dưới 
   "Benefit": ["array (Quyền lợi)"]
 }
 
+
 2. FPT Jobs (Tuyển dụng đa ngành)
 {
   "Link": "string (URL chi tiết công việc)",
@@ -32,6 +33,7 @@ Mỗi nguồn có cấu trúc dữ liệu riêng, được chuẩn hóa dưới 
     "Điện thoại": "string"
   }
 }
+
 
 3. edX (Khóa học online quốc tế)
 {
@@ -60,6 +62,7 @@ Mỗi nguồn có cấu trúc dữ liệu riêng, được chuẩn hóa dưới 
   ]
 }
 
+
 5. VnExpress (Báo điện tử)
 {
   "Link": "string (URL bài báo)",
@@ -68,6 +71,7 @@ Mỗi nguồn có cấu trúc dữ liệu riêng, được chuẩn hóa dưới 
   "Content": "string (Nội dung chi tiết bài báo)"
 }
 
+
 6. Coursera (Khóa học online quốc tế)
 {
   "course_title": "string (Tên khóa học/chuỗi chuyên ngành)",
@@ -75,6 +79,7 @@ Mỗi nguồn có cấu trúc dữ liệu riêng, được chuẩn hóa dưới 
   "course_links": "string (URL khóa học)",
   "course_skill_gains": ["array (Kỹ năng đạt được)"]
 }
+
 
 🗂️ Mục đích sử dụng
 
